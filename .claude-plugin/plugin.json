@@ -1,7 +1,7 @@
 {
   "name": "twilio-claude-plugin",
   "version": "1.3.0",
-  "description": "Twilio CPaaS prototyping expertise for Claude Code - brings Voice, Messaging, Verify, Sync, TaskRouter, and ConversationRelay knowledge to any project",
+  "description": "Twilio CPaaS prototyping expertise for Claude Code - brings Voice, Messaging, Verify, Sync, TaskRouter, ConversationRelay, and the Conversations layer (Conversation Orchestrator, Customer Memory, Conversational Intelligence, Agent Connect) knowledge to any project",
   "author": {
     "name": "wittyreference",
     "url": "https://github.com/wittyreference"
@@ -18,6 +18,11 @@
     "telephony",
     "verify",
     "sync",
-    "taskrouter"
+    "taskrouter",
+    "ai-agents",
+    "conversations",
+    "customer-memory",
+    "conversational-intelligence",
+    "agent-connect"
   ]
 }
