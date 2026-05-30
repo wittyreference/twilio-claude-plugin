@@ -91,9 +91,9 @@ Or add to your `~/.claude/settings.json`:
 
 ## What's Included
 
-### MCP Tools (310 Twilio API Tools)
+### MCP Tools (350+ Twilio API Tools)
 
-The plugin includes an MCP server that gives Claude direct access to 310 Twilio API tools — messaging, voice, conferences, recordings, TaskRouter, Sync, payments, phone numbers, Studio flows, and more. Tools are automatically available when the plugin is enabled and environment variables are set.
+The plugin includes an MCP server that gives Claude direct access to 350+ Twilio API tools — messaging, voice, conferences, recordings, TaskRouter, Sync, payments, phone numbers, Studio flows, the Conversations layer, and more. Tools are automatically available when the plugin is enabled and environment variables are set.
 
 **Capabilities include:**
 - Send SMS/MMS, manage messaging services, content templates
@@ -104,6 +104,7 @@ The plugin includes an MCP server that gives Claude direct access to 310 Twilio 
 - Verify: send and check OTP codes
 - Studio: trigger flows, inspect executions
 - Voice Intelligence: transcriptions, operator analysis
+- Conversations layer: omnichannel conversation tracking (Conv v2), customer memory profiles + Recall, Conversational Intelligence v3 Language Operators
 - And many more (video rooms, proxy, SIP trunking, regulatory bundles, etc.)
 
 **Example prompts:**
@@ -165,6 +166,12 @@ The plugin loads domain knowledge automatically when relevant:
 - `sip-byoc` - SIP trunking and Bring Your Own Carrier
 - `payments` - Payment processing patterns and flows
 - `compliance-regulatory` - Regulatory bundles and compliance
+
+**Conversations Layer (AI agents + omnichannel):**
+- `conversations-v2` - Conversation Orchestrator: omnichannel conversation tracking across SMS, Voice, WhatsApp, RCS, Chat, Email
+- `customer-memory` - Customer profiles with traits, observations, summaries, and semantic+lexical Recall search
+- `conversational-intelligence` - Conversational Intelligence v3: real-time and post-call analysis with Language Operators
+- `agent-connect` - Twilio Agent Connect (TAC) SDK middleware for LLM-powered voice/SMS agents with automatic memory retrieval
 
 **Reference:**
 - `twilio-cli` - Comprehensive CLI command reference

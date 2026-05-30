@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "twilio-claude-plugin",
-      "description": "Twilio CPaaS prototyping expertise - brings Voice, Messaging, Verify, Sync, TaskRouter, and ConversationRelay knowledge to any project",
+      "description": "Twilio CPaaS prototyping expertise - brings Voice, Messaging, Verify, Sync, TaskRouter, ConversationRelay, and the Conversations layer (Conversation Orchestrator, Customer Memory, Conversational Intelligence, Agent Connect) knowledge to any project",
       "version": "1.0.0",
       "source": "./"
     }

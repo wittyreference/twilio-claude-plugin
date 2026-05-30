@@ -5,7 +5,7 @@
     {
       "name": "twilio-claude-plugin",
       "path": ".",
-      "description": "Twilio CPaaS prototyping expertise for Claude Code"
+      "description": "Twilio CPaaS prototyping expertise for Claude Code - Voice, Messaging, Verify, Sync, TaskRouter, ConversationRelay, and the Conversations layer (Conversation Orchestrator, Customer Memory, Conversational Intelligence, Agent Connect)"
     }
   ]
 }
