@@ -44,7 +44,7 @@ POST /2010-04-01/Accounts/{SID}/Keys.json
 FriendlyName=iam-skill-test-key
 ```
 
-**Result**: Key created. Response includes `secret` (32 chars, base62: `Ma9ZHnBHKYxFgDWbh5AcliMYdbJgxtjL`).
+**Result**: Key created. Response includes `secret` (32 chars, base62: `<API_KEY_SECRET>`).
 
 Evidence: SK...
 
@@ -62,7 +62,7 @@ GET /2010-04-01/Accounts.json?PageSize=5
 POST https://accounts.twilio.com/v1/AuthTokens/Secondary
 ```
 
-**Result**: `secondary_auth_token: "ff5711b12ae90b6da1d9753da7959c2f"` (32 chars, hex). Dates in ISO 8601 format (unlike v2010 RFC 2822).
+**Result**: `secondary_auth_token: "<SECONDARY_AUTH_TOKEN>"` (32 chars, hex). Dates in ISO 8601 format (unlike v2010 RFC 2822).
 
 ### Test 5: List Signing Keys (v2010)
 
@@ -237,8 +237,8 @@ Evidence: SK...
 
 ### Test 25: Secret Format Analysis
 
-- API Key secrets: 32 chars, base62 (e.g., `Ma9ZHnBHKYxFgDWbh5AcliMYdbJgxtjL`)
-- Auth tokens: 32 chars, hex (e.g., `ff5711b12ae90b6da1d9753da7959c2f`)
+- API Key secrets: 32 chars, base62 (e.g., `<API_KEY_SECRET>`)
+- Auth tokens: 32 chars, hex (e.g., `<SECONDARY_AUTH_TOKEN>`)
 
 ### Test 26: Invalid Permission Path
 
