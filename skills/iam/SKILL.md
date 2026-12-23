@@ -178,7 +178,7 @@ See `references/test-results.md` for the full magic phone number table.
 
 2. **Keys and SigningKeys are the same resource**: Both v2010 endpoints (`/Keys.json` and `/SigningKeys.json`) return the same SK-prefixed keys. The v1 API shows `flags: ["rest_api", "signing"]` on standard keys, confirming dual purpose. There is no separate "signing-only" key type. [Evidence: SK5d87b5ae appeared in both list responses]
 
-3. **Key secret is 32 chars, base62; auth token is 32 chars, hex**: API key secrets use alphanumeric characters (base62). Auth tokens use lowercase hex characters only. Both are 32 characters. [Evidence: Ma9ZHnBHKYxFgDWbh5AcliMYdbJgxtjL vs ff5711b12ae90b6da1d9753da7959c2f]
+3. **Key secret is 32 chars, base62; auth token is 32 chars, hex**: API key secrets use alphanumeric characters (base62). Auth tokens use lowercase hex characters only. Both are 32 characters. [Evidence: <API_KEY_SECRET> vs <SECONDARY_AUTH_TOKEN>]
 
 4. **FriendlyName omission produces null, not a default**: Creating a key without `FriendlyName` sets it to `null`, not a generated default name. [Evidence: SK40efc57a]
 
